@@ -98,10 +98,10 @@ USE_I18N = True
 USE_TZ = True
 
 
-STATIC_URL = "/static/"
+STATIC_URL = "/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
 STATICFILES_DIRS = []
 
 STATICFILES_STORAGE = "whitenoise.storage.CompressedManifestStaticFilesStorage"
 
-FRONTEND_BUILD_DIR = STATIC_ROOT
+FRONTEND_BUILD_DIR = BASE_DIR / "staticfiles"
