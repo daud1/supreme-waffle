@@ -12,9 +12,9 @@ SECRET_KEY = os.environ.get(
     "SECRET_KEY", "django-insecure-wn+tc@0dwzr$mdey!bop04!=2kbs3#+-**vy2t-k69v+tc(g45"
 )
 
-DEBUG = True
+DEBUG = os.environ.get("DEBUG", "False")
 
-ALLOWED_HOSTS = os.environ.get("ALLOWED_HOSTS", "localhost,127.0.0.1").split(",")
+ALLOWED_HOSTS = os.environ.get("ALLOWED_HOSTS", "localhost,127.0.0.1,.up.railway.app").split(",")
 
 
 INSTALLED_APPS = [
@@ -102,8 +102,6 @@ STATIC_URL = "/static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
 STATICFILES_DIRS = []
 
-# WhiteNoise storage for compressed static files
 STATICFILES_STORAGE = "whitenoise.storage.CompressedManifestStaticFilesStorage"
 
-# Frontend build path for serving React app
 FRONTEND_BUILD_DIR = STATIC_ROOT

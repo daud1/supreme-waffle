@@ -12,8 +12,6 @@ urlpatterns = [
     path("api/", include("trips.urls")),
 ]
 
-# Serve React static files for SPA routing
-# Serve index.html for root
 urlpatterns += [
     re_path(
         r"^$",
@@ -21,14 +19,12 @@ urlpatterns += [
     ),
 ]
 
-# Serve assets from the frontend build
 urlpatterns += [
     re_path(
         r"^(?:assets|static)/(?P<path>.*)$", serve, {"document_root": settings.FRONTEND_BUILD_DIR}
     ),
 ]
 
-# Serve React app for all other routes (SPA support) - must be last
 urlpatterns += [
     re_path(
         r"^(?P<path>.*)$",
@@ -38,7 +34,6 @@ urlpatterns += [
     ),
 ]
 
-# Add static file serving in development
 if settings.DEBUG:
     from django.conf.urls.static import static
 

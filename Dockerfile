@@ -41,6 +41,7 @@ RUN pip install --no-cache-dir \
 COPY manage.py ./
 COPY routeplanner/ ./routeplanner/
 COPY trips/ ./trips/
+COPY templates/ ./templates/
 
 COPY --from=frontend-builder /app/frontend/dist ./staticfiles
 
