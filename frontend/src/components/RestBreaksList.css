@@ -1,0 +1,86 @@
+.rest-breaks-list {
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 16px;
+}
+
+.rest-breaks-list h4 {
+  margin: 0 0 12px 0;
+  color: #333;
+  font-size: 1rem;
+}
+
+.rest-breaks-list.empty {
+  color: #666;
+  font-style: italic;
+}
+
+.breaks-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rest-break-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.rest-break-item:last-child {
+  border-bottom: none;
+}
+
+.break-number {
+  width: 28px;
+  height: 28px;
+  background: #7cb342;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+
+.break-details {
+  flex: 1;
+}
+
+.break-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.break-duration {
+  font-weight: 600;
+  color: #333;
+}
+
+.break-type {
+  font-size: 11px;
+  padding: 2px 8px;
+  background: #e8f5e9;
+  color: #558b2f;
+  border-radius: 10px;
+  text-transform: uppercase;
+}
+
+.break-location {
+  font-size: 13px;
+  color: #666;
+}
+
+.break-time {
+  font-size: 12px;
+  color: #888;
+  margin-top: 2px;
+}
